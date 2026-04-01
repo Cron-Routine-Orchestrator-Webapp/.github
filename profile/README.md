@@ -3,6 +3,7 @@
 </p>
 
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/Cron-Routine-Orchestrator-Webapp)
+[![GitHub Release](https://img.shields.io/github/v/release/Cron-Routine-Orchestrator-Webapp/.github?display_name=tag&style=flat&label=GitHub%20Release&color=%233e85e0)](https://github.com/Cron-Routine-Orchestrator-Webapp/.github/releases/latest)
 
 # CROW - Cron Routine Orchestrator Webapp
 
