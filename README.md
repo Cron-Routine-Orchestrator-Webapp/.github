@@ -1,3 +1,3 @@
 # .github
 
-An overview for CROW (Cron-Routine-Orchestrator-Webapp)
+Overview of the CROW project (Cron Routine Orchestrator Webapp).
