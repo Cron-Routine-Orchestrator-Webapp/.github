@@ -24,7 +24,7 @@ Full documentation and usage guides are available on DeepWiki:
 
 ## Getting started
 
-See the top-level README files in the `CROW-Client` and `CROW-Server` repositories for installation and setup instructions. Installer scripts are available in the `docs/installer` folders of each project.
+See the top-level README files in the `CROW-Client` and `CROW-Server` repositories for installation and setup instructions.
 
 ## Contributing
 
